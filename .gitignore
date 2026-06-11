@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+
+# local build / verification artifacts (not needed to run the site)
+_src/_prof*/
+_src/v_*.png
+_src/*.html
+
+# railway local link config
+.railway/
+
+# os / editor
+.DS_Store
+Thumbs.db
+*.log
